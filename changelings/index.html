@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Changelings Comic</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Fauna+One&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/baguetteBox.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-brand">
+                <h1>Changelings</h1>
+            </div>
+            <div class="nav">
+                <button class="hamburger">☰</button>
+                <ul class="nav-menu">
+                    <li><a href="#about-section">About</a></li>
+                    <li><a href="#portfolio-section">Work</a></li>
+                    <li><a href="#contact-section">Contact</a></li>
+                </ul>
+            </div>
+
+        </nav>
+    </header>
+    <main>
+
+        <div class="slideshow-container">
+
+            <!-- Full-width images with number and caption text -->
+            <div class="mySlides fade">
+                <div class="numbertext">1 / 3</div>
+                <img src="images/hedidit.jpg" style="width:100%">
+                <div class="text">Caption Text</div>
+            </div>
+
+            <div class="mySlides fade">
+                <div class="numbertext">2 / 3</div>
+                <img src="images/sonboy.png" style="width:100%">
+                <div class="text">Caption Two</div>
+            </div>
+
+            <div class="mySlides fade">
+                <div class="numbertext">3 / 3</div>
+                <img src="images/changeling1.png" style="width:100%">
+                <div class="text">Caption Three</div>
+            </div>
+
+            <!-- Next and previous buttons -->
+            <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+            <a class="next" onclick="plusSlides(1)">&#10095;</a>
+        </div>
+        <br>
+
+        <!-- The dots/circles -->
+        <div style="text-align:center">
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+
+
+
+
+
+
+
+            <section class="about-section" id="about-section">
+                <div class="about-content">
+                    <h2><span class="accent-1">☂︎</span>Changelings</h2>
+                    <p>The website is kind of a mess right now, I'm cleaning up the lightbox grid version of the
+                        portfolio to try and make what I want.</p>
+                </div>
+            </section>
+            <section class="portfolio-section" id="portfolio-section">
+                <div class="portfolio-content">
+                    <h2>Characters</h2>
+                    <div class="flex-container-grid">
+                        <div class="portfolio-item flex-item-grid">
+                            <a href="images/hedidit.jpg" data-caption="Caption for Lightbox"><img
+                                    src="images/hedidit.jpg"
+                                    alt="The third-year characters from a comic I'm making with a friend."></a>
+                            <h3>The Third Years</h3>
+                            <p>A meme redraw of the four main third year students from a story/comic I am writing with a
+                                friend.
+                            </p>
+                        </div>
+                        <div class="portfolio-item flex-item-grid">
+                            <a href="images/himemani-cover.png" data-caption="Idk dude"><img
+                                    src="images/himemani-cover.png"
+                                    alt="The tentative cover for a book I'm writing."></a>
+                            <h3>Princess and Mania Cover</h3>
+                            <p>The potential cover for a book I am writing.</p>
+                        </div>
+                        <div class="portfolio-item flex-item-grid">
+                            <a href="images/imuru.png" data-caption="Imuru"><img src="images/imuru.png"
+                                    alt="The Goddess of Death from a story I'm writing."></a>
+                            <h3>Imuru</h3>
+                            <p>Concept art of the the Goddess of Death in a story I am workshopping.</p>
+                        </div>
+                        <div class="portfolio-item flex-item-grid">
+                            <a href="images/sonboy.png" data-caption="Alya"><img src="images/sonboy.png"
+                                    alt="My son named Alya.">
+                                <h3>Son Boy Allowed</h3>
+                                <p>My son. He's allowed.</p>
+                        </div>
+                        <div class="portfolio-item flex-item-grid">
+                            <img src="images/eva.png" alt="One of the protagonists from a book I'm writing, in 3D.">
+                            <h3>Eva</h3>
+                            <p>One of the protagonists from a book I'm writing, in 3D chibi form.
+                            </p>
+                        </div>
+                        <div class="portfolio-item flex-item-grid">
+                            <img src="images/chime.png" alt="Sprite I made for a game.">
+                            <h3>Chime Protag</h3>
+                            <p>A sprite I made for a game.</p>
+                        </div>
+                        <div class="portfolio-item flex-item-grid">
+                            <img src="images/russian-still.png" alt="Frame from an animation I made.">
+                            <h3>Hello, How Are You?</h3>
+                            <p>Frame from a quick rotoscoping animation I made.</p>
+                        </div>
+                        <div class="portfolio-item flex-item-grid">
+                            <img src="images/bouzu.png" alt="This is me, but upside-down.">
+                            <h3>Me</h3>
+                            <p>My avatar, upside-down.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="contact-section" id="contact-section">
+                <div class="contact-content">
+                    <h2>Contact Me</h2>
+                    <p>Email: amity.bouzu@gmail.com</p>
+                </div>
+            </section>
+    </main>
+    <footer class="flex-container">
+        <p>&copy; 2026 Alice Rennie </p>
+        <div class="social-links">
+            <a href="#"><img src="images/icon-logo-instagram.png" alt="Instagram"></a>
+            <a href="#"><img src="images/icon-logo-twitter.png" alt="Twitter"></a>
+            <a href="#"><img src="images/icon-logo-youtube.png" alt="Youtube"></a>
+        </div>
+    </footer>
+    <script src="js/hamburger.js"></script>
+    <script src="js/baguetteBox.js"></script>
+    <script src="js/slideshow.js"></script>
+    <script>
+        baguetteBox.run(".flex-container-grid", {
+            captions: true
+        })
+    </script>
+</body>
+
+</html>
